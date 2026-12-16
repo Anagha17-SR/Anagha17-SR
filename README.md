@@ -13,7 +13,7 @@ Currently seeking opportunities in IT Support, Help Desk, Desktop Support and IT
 ## Certifications
 
 - CompTIA Security+ (SY0-701)
-- CompTIA A+ (In Progress)
+- CompTIA Network+ (In Progress)
 
 ## Technical Skills
 
